@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|c:\\users\\eren\\desktop\\projects\\miniorderapp\\miniorderapp.api\\miniorderapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|solutionrelative:miniorderapp.api\\miniorderapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|c:\\users\\eren\\desktop\\projects\\miniorderapp\\miniorderapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|solutionrelative:miniorderapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|c:\\users\\eren\\desktop\\projects\\miniorderapp\\miniorderapp.api\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|solutionrelative:miniorderapp.api\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1205AB0A-03D8-872C-B67D-6DC339167275}|MiniOrderApp.Tests\\MiniOrderApp.Tests.csproj|c:\\users\\eren\\desktop\\projects\\miniorderapp\\miniorderapp.tests\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1205AB0A-03D8-872C-B67D-6DC339167275}|MiniOrderApp.Tests\\MiniOrderApp.Tests.csproj|solutionrelative:miniorderapp.tests\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|c:\\users\\eren\\desktop\\projects\\miniorderapp\\miniorderapp.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0AAF78E-5327-5BBE-42F2-F5DA11A5B4F0}|MiniOrderApp.Api\\MiniOrderApp.Api.csproj|solutionrelative:miniorderapp.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MiniOrderApp.Api",
+              "DocumentMoniker": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\MiniOrderApp.Api.csproj",
+              "RelativeDocumentMoniker": "MiniOrderApp.Api\\MiniOrderApp.Api.csproj",
+              "ToolTip": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\MiniOrderApp.Api.csproj",
+              "RelativeToolTip": "MiniOrderApp.Api\\MiniOrderApp.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-04T12:22:03.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "MiniOrderApp.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\appsettings.json",
+              "RelativeToolTip": "MiniOrderApp.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-04T12:22:01.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "MiniOrderApp.Api\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\Services\\OrderService.cs",
+              "RelativeToolTip": "MiniOrderApp.Api\\Services\\OrderService.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAwwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T12:18:49.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Tests\\OrderServiceTests.cs",
+              "RelativeDocumentMoniker": "MiniOrderApp.Tests\\OrderServiceTests.cs",
+              "ToolTip": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Tests\\OrderServiceTests.cs",
+              "RelativeToolTip": "MiniOrderApp.Tests\\OrderServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T12:13:15.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "MiniOrderApp.Api\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Eren\\Desktop\\Projects\\MiniOrderApp\\MiniOrderApp.Api\\Services\\ProductService.cs",
+              "RelativeToolTip": "MiniOrderApp.Api\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T12:13:02.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
